@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hoops Academy | Training</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Hoops Academy</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="fundamentals.html">Fundamentals</a>
+    <a href="training.html">Training</a>
+    <a href="contact.html">Contact</a>
+    <a href="explanation.html">How It Was Made</a>
+  </nav>
+</header>
+
+<main class="content">
+  <h2>Training and Physical Development</h2>
+
+  <p>
+    Training is essential for improving basketball performance. Skill alone is not enough. Players must develop strength, speed, and endurance to perform well during games.
+  </p>
+
+  <h3>Vertical Jump Training</h3>
+  <p>
+    A higher vertical jump helps players dunk, rebound, and block shots. Vertical improvement comes from leg strength and explosive movement.
+  </p>
+  <ul>
+    <li>Bodyweight squats to build leg strength</li>
+    <li>Calf raises for ankle power</li>
+    <li>Jump squats for explosiveness</li>
+    <li>Maximum effort jumps to improve coordination</li>
+  </ul>
+
+  <h3>Ball Handling Drills</h3>
+  <p>
+    Ball handling allows players to control the ball under pressure. Daily practice helps build confidence and reduces turnovers during games.
+  </p>
+  <ul>
+    <li>Pound dribbles to improve control</li>
+    <li>Crossover dribbles to change direction</li>
+    <li>Between-the-legs dribbles for coordination</li>
+    <li>Behind-the-back dribbles for protection</li>
+  </ul>
+
+  <h3>Conditioning</h3>
+  <p>
+    Basketball is a fast-paced sport that requires stamina. Conditioning helps players stay active and focused throughout the game.
+  </p>
+  <ul>
+    <li>Suicides for speed and endurance</li>
+    <li>Defensive slides for lateral movement</li>
+    <li>Jogging for cardiovascular fitness</li>
+  </ul>
+
+  <!-- New Exercises Section -->
+  <h3>Additional Training Exercises</h3>
+  <p>
+    To further improve your basketball performance, you can add these drills to your routine. Ladder drills or cone agility drills help improve footwork and quick direction changes. Medicine ball throws build upper body strength, which helps with passing and rebounding. Resistance band exercises can strengthen shoulders, wrists, and core, which is essential for better shooting form. Wall sit holds or plank exercises increase lower body and core endurance, making it easier to stay low in defensive stances during games. Finally, practicing layups from both sides of the basket while moving at game speed helps develop coordination and finishing skills.
+  </p>
+</main>
+
+
+<footer>
+  <p>© 2026 Hoops Academy</p>
+</footer>
+<script>
+  document.body.classList.add("fade-in");
+
+  document.querySelectorAll("a").forEach(link => {
+    if (link.href && link.href.includes(".html")) {
+      link.addEventListener("click", e => {
+        e.preventDefault();
+        document.body.classList.add("fade-out");
+        setTimeout(() => {
+          window.location = link.href;
+        }, 400);
+      });
+    }
+  });
+</script>
+
+
+</body>
+</html>
